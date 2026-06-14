@@ -5,7 +5,7 @@ let offBulb = document.querySelector("#off");
 
 onBulb.addEventListener("click", () => {
     console.log("clickable");
-    bulb.src = "./images/bulb2.jpg";
+    bulb.src = "./images/bulb2.png";
 })
 
 offBulb.addEventListener("click", () => {
